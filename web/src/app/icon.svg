@@ -1,0 +1,28 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="14" fill="#0E0F11" />
+  <g transform="translate(2, 6) scale(0.88)">
+    <polygon
+      points="25,8 45,28 25,48 5,28"
+      stroke="#F5F5F0"
+      stroke-width="5.2"
+      stroke-linejoin="miter"
+    />
+    <polygon
+      points="43,8 63,28 43,48 23,28"
+      stroke="#52565E"
+      stroke-width="5.2"
+      stroke-linejoin="miter"
+    />
+    <line
+      x1="40.5"
+      y1="32.5"
+      x2="28"
+      y2="45"
+      stroke="#F5F5F0"
+      stroke-width="5.2"
+      stroke-linecap="butt"
+    />
+    <polygon points="34,21.5 27.5,28 34,34.5" fill="#00A86B" />
+    <polygon points="34,21.5 40.5,28 34,34.5" fill="#007A4D" />
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+# Data binaries (generated locally or in CI; only web/public/data/ JSONs are committed)
+data/*.duckdb*
+data/bronze/*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Next.js / Node / Vercel
+web/node_modules/
+web/.next/
+web/out/
+*.tsbuildinfo
+.vercel/
+**/.vercel/
+.env
+.env.*
+**/.env*
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+{"run_at":"2026-12-07T02:34:16Z","bcb_latency_ms":6983.65,"yfinance_latency_ms":9814.19,"duckdb_build_ms":823.69,"bronze_macro_rows":1829,"bronze_fii_rows":18720,"silver_filtered_rows":3,"gold_timeseries_rows":18717,"gold_weekly_rows":261,"tickers_exported":15,"sha256_manifest":"1b44a1baa8caaafce3cd19364099ed88adc7c35cd79d99bc895bd97530934264"}
