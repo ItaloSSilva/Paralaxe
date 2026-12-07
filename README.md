@@ -1,5 +1,9 @@
 # Paralaxe
 
+<p align="center">
+  <img src="web/src/app/icon.svg" alt="Logo do Paralaxe" width="96">
+</p>
+
 **Dois planos. Zero ilusão.**
 
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
